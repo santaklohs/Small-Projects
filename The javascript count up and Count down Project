@@ -1,0 +1,6 @@
+function quickLoop(n){for (let i=1 ;i<n; i++) console.log(i);}
+function countdown(n){while(n>0) {console.log(n);n--;}}
+quickLoop(3);
+countdown(3);
+/** what here is going is quickloop is counting form 1 to 2 and stoping at 3 
+ * same way the countdown is counting backward form 3 to 1 and stops at 1 */
